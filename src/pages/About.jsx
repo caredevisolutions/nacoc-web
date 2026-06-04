@@ -285,13 +285,19 @@ He continues to shape the future of resilient, inclusive, and environmentally re
              transition={{ duration: 0.6 }}
              className="lg:w-1/2"
            >
-              <h1 className="text-4xl lg:text-6xl font-heading font-bold text-slate-900 mb-6 leading-tight">
-                Advancing the <br/>
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Economic Future</span>
-              </h1>
-              <p className="text-lg text-slate-600 leading-relaxed font-body border-l-4 border-secondary pl-4 max-w-lg">
-                The Nepalese American Chamber of Commerce (NACOC) is dedicated to advocating for responsive government, quality education, and preserving the unique characteristics of the DFW Nepali community.
-              </p>
+               <h1 className="text-3xl lg:text-5xl font-heading font-bold text-slate-900 mb-6 leading-tight">
+                 Advancing Business.<br/>
+                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Empowering Communities.</span><br/>
+                 Building the Future.
+               </h1>
+               <div className="text-slate-600 leading-relaxed font-body max-w-xl space-y-4">
+                 <p>
+                   The Nepalese American Chamber of Commerce (NACOC) serves as the leading voice for Nepalese American entrepreneurs, professionals, and businesses. We are committed to advancing economic growth, supporting business development, advocating for policies that strengthen commerce, and creating opportunities that empower our community to thrive.
+                 </p>
+                 <p>
+                   Through strategic partnerships, leadership development, networking, education, and advocacy, NACOC connects businesses with the resources and relationships they need to succeed. Together, we are building a stronger, more prosperous future for the Nepalese American business community and the regions we serve.
+                 </p>
+               </div>
            </motion.div>
            
            <motion.div 
