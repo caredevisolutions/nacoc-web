@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Check, Star, Zap, Crown, Award, ArrowRight, Clock } from 'lucide-react';
+import { Check, Award, ArrowRight, Clock } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
 // Feature flag: when 'true', the "Choose Plan" buttons are active and route
@@ -21,28 +21,6 @@ const Membership = () => {
   };
 
   const tiers = [
-    {
-      name: 'General Member',
-      icon: <Zap className="w-6 h-6" />,
-      price: '$100',
-      period: '/ year',
-      description: 'Perfect for individuals and small startups looking to connect.',
-      features: ['Directory Listing', 'Free Access to Mixers', 'Newsletter Subscription', 'Member Badge'],
-      popular: false,
-      color: 'from-blue-400 to-cyan-500',
-      shadow: 'shadow-blue-200'
-    },
-    {
-      name: 'Corporate Member',
-      icon: <Crown className="w-6 h-6" />,
-      price: '$500',
-      period: '/ year',
-      description: 'Ideal for established businesses seeking visibility and growth.',
-      features: ['Priority Directory Listing', 'Free Access to Mixers', 'Newsletter Subscription', 'Logo on Website Homepage', 'Event Sponsorship Discount', 'Job Posting Privileges'],
-      popular: true,
-      color: 'from-primary to-primary-light',
-      shadow: 'shadow-primary/30'
-    },
     {
       name: 'Life Member',
       icon: <Award className="w-6 h-6" />,
@@ -116,7 +94,7 @@ const Membership = () => {
         </div>
 
         {/* Pricing Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto items-start">
+        <div className="grid grid-cols-1 gap-8 max-w-md mx-auto">
           {tiers.map((tier, index) => (
             <motion.div 
               key={index}

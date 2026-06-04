@@ -19,7 +19,7 @@ const Footer = () => {
             </div>
             
             <p className="text-sm leading-relaxed text-slate-300">
-              <span className="font-bold text-white">Nepalese American Chamber of Commerce</span> advances the economic environment for business, advocating for responsive government and quality education in our community.
+              <span className="font-bold text-white">Nepalese American Chamber of Commerce</span> serves as the leading voice for Nepalese American entrepreneurs, professionals, and businesses — advancing economic growth, supporting business development, and creating opportunities that empower our community to thrive.
             </p>
             
             <div className="flex gap-3">
