@@ -4,9 +4,12 @@ import { FileText, Mic, BookOpen, ExternalLink, Download, Play, ArrowRight, Zap,
 
 const Resources = () => {
   const newsletters = [
+    { month: 'May', year: '2026', link: '#' },
+    { month: 'February', year: '2026', link: '#' },
     { month: 'November', year: '2025', link: '#' },
     { month: 'August', year: '2025', link: '#' },
     { month: 'May', year: '2025', link: '#' },
+    { month: 'February', year: '2025', link: '#' },
     { month: 'October', year: '2024', link: '#' },
     { month: 'July', year: '2024', link: '#' },
     { month: 'April', year: '2024', link: '#' },
@@ -106,8 +109,7 @@ const Resources = () => {
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {newsletters.map((item, index) => (
-                    <motion.a 
-                        href={item.link}
+                    <motion.div
                         key={index}
                         whileHover={{ y: -4 }}
                         className="group bg-slate-50 border border-slate-100 p-6 rounded-2xl hover:bg-white hover:shadow-lg hover:shadow-blue-900/5 transition-all duration-300 flex items-start gap-4"
@@ -121,11 +123,15 @@ const Resources = () => {
                                 <span className="text-[10px] font-bold bg-slate-200 text-slate-600 px-2 py-0.5 rounded uppercase">{item.year}</span>
                              </div>
                              <p className="text-xs text-slate-500 mb-3">Community Updates & Highlights</p>
-                             <div className="flex items-center text-xs font-bold text-blue-600 opacity-0 group-hover:opacity-100 transition-opacity -ml-2 group-hover:ml-0 duration-300">
+                             <a
+                                href={item.link}
+                                download
+                                className="inline-flex items-center text-xs font-bold text-blue-600 opacity-0 group-hover:opacity-100 transition-opacity -ml-2 group-hover:ml-0 duration-300 hover:text-blue-800"
+                             >
                                 Download PDF <Download size={12} className="ml-1" />
-                             </div>
+                             </a>
                         </div>
-                    </motion.a>
+                    </motion.div>
                 ))}
             </div>
         </div>
