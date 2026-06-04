@@ -204,10 +204,6 @@ const Membership = () => {
                 <span className="h-1 w-12 bg-slate-200 group-hover:bg-primary rounded-full transition-colors"></span>
              </div>
              <div className="flex flex-col items-center gap-2 group cursor-default">
-                <span className="text-xl lg:text-2xl font-bold text-slate-400 group-hover:text-primary transition-colors">IBC</span>
-                <span className="h-1 w-12 bg-slate-200 group-hover:bg-primary rounded-full transition-colors"></span>
-             </div>
-             <div className="flex flex-col items-center gap-2 group cursor-default">
                 <span className="text-xl lg:text-2xl font-bold text-slate-400 group-hover:text-primary transition-colors">MMB Live Solution</span>
                 <span className="h-1 w-12 bg-slate-200 group-hover:bg-primary rounded-full transition-colors"></span>
              </div>
